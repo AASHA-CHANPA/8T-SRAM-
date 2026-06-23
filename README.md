@@ -11,6 +11,7 @@ A. Design Methodology:-
 Read stability was analyzed using Cell Ratio (CR):-
 
 CR = (W/L)*PullDown / (W/L)*Access
+
 Simulation results showed: Minimum CR ≈ 1.4
 to ensure: V_bump < V_trip
 
@@ -19,6 +20,7 @@ to ensure: V_bump < V_trip
 Write ability was analyzed using Pull-Up Ratio (PR):-
 
 PR = (W/L)*Access / (W/L)*PullUp
+
 Simulation results showed: Maximum PR ≈ 1.3
 to ensure: successful write operations.
 
